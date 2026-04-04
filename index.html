@@ -393,7 +393,12 @@
                     we'll figure out the rest. Payment is simply <strong>Cash Only</strong> when we meet.</p>
 
                 <div class="form-container glass-panel">
-                    <form id="bookingForm" action="send.php" method="POST">
+                    <form id="bookingForm" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Web3Forms Access Key -->
+                        <input type="hidden" name="access_key" value="a766604d-fa83-40f5-b23f-20681464e928">
+                        <input type="hidden" name="subject" value="【新規リクエスト】Kyoto Bar Hopping">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
                         <dl class="custom-form">
                             <dt><span class="badge-req">Required</span> Name</dt>
                             <dd>
